@@ -1,0 +1,12 @@
+.env
+.env.*
+*.env
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+node_modules/
+dist/
+.DS_Store
+backend/data/faiss_index.bin
+backend/data/faiss_index.bin.ids
